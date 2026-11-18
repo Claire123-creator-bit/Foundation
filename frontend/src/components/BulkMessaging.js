@@ -57,8 +57,8 @@ function BulkMessaging() {
           <div style={s.successBox}>
             <span style={{ fontSize: 28 }}>✅</span>
             <div>
-              <p style={s.successTitle}>SMS Sent Successfully</p>
-              <p style={s.successSub}>Queued to <strong>{result}</strong> member{result !== 1 ? 's' : ''}. Messages will arrive on their registered phone numbers shortly.</p>
+              <p style={s.successTitle}>SMS Accepted by Provider</p>
+              <p style={s.successSub}>Queued to <strong>{result}</strong> member{result !== 1 ? 's' : ''}. Provider acceptance does not confirm delivery to the handset.</p>
             </div>
             <button style={s.resetBtn} onClick={() => setResult(null)}>Send Another</button>
           </div>
